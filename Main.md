@@ -10,5 +10,5 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows[첫번째 �
       * 문자형: char
       * 논리형: boolean
       * 문자열형: String
-   * 참조 자료형: 모든
+   * 참조 자료형: 모든 클래스형 인터페이스
    
