@@ -19,6 +19,5 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
 [03](https://github.com/kk36931112/24_HRD_JAVA/blob/main/VarTest3.java)
 [04](https://github.com/kk36931112/24_HRD_JAVA/blob/main/VarTest4.java)
 [05](https://github.com/kk36931112/24_HRD_JAVA/blob/main/VarTest5.java)](https://github.com/kk36931112/24_HRD_JAVA/tree/main/day01)
-## 자바02
-# 조건문
+
    
