@@ -11,8 +11,8 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
       * 논리형: boolean
       * 문자열형: String
    * 참조 자료형: 모든 클래스형 인터페이스
-   * 형식: 클래스이름 변수명 = new 클래스 이름()
-   * 예) Scanner scan = new Scanner(System.in)
+      * 형식: 클래스이름 변수명 = new 클래스 이름()
+      * 예) Scanner scan = new Scanner(System.in)
 ## 자바02
 * 조건문
    * if문 : if(조건식){조건이 참인 경우 실행할 문장}
