@@ -12,6 +12,16 @@ https://www.oracle.com/kr/java/technologies/downloads/#jdk22-windows
       * 문자열형: String
    * 참조 자료형: 모든 클래스형 인터페이스
    * 형식: 클래스이름 변수명 = new 클래스 이름()
-
+   * 예) Scanner scan = new Scanner(System.in)
+## 자바02
+* 조건문
+   * if문 : if(조건식){조건이 참인 경우 실행할 문장}
+   * if else문: 조건이 참과 거짓인 경우 둘 중 하나를 선택 실행
+   * switch문
+* 반복문
+   * for문:
+   * while문:
+   * do while문:
+* 참조형
 
    
