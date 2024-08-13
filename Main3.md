@@ -13,3 +13,10 @@
     * 상속 방법 : implements
     * 다중상속 가능
 ## 자바06
+*쇼핑몰 관리 실전 프로그래밍 완성
+*자바 입출력(Input Output)
+   *스트림이란?
+   *Data source(File, Keyboard, 원격 컴퓨터): 데이터의 근원(소스)
+Data Destination(파일, 모니터, 프린터, 메모리): 데이터가 최종적으로 도착하는 곳
+       *데이터 소스ㅇ ==========>ㅇ 프로그램 ㅇ==========> ㅇ 데이터 목적지 입력 스트림 출력 스트림
+        *ex) System 클래스의 InputStream 클래스 변수-> in " PrintStream 클래스변수-> out/err
