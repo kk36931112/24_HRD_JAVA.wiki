@@ -18,4 +18,4 @@ ex)System클래스의 InputStream클래스 변수 -> in
 --> XXXOutputStream/InputStream
 |
 +--케릭터기반 스트림(2바이트 단위로 데이터가 이동)
---> XXXWriter/Reader 한글등 텍스트
+--> XXXWriter/Reader 한글등 텍스트 기반의 데이터
