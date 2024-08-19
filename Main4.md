@@ -24,3 +24,12 @@ ex)System클래스의 InputStream클래스 변수 -> in
          * ArrayList, Vector, LinkedList
     * Set 컬렉션 : 순서가 없고, 중복 허용 하지 않는다.
          * HashSet, HashTable
+## 09
+* 데이터베이스 입출력
+* JDBC 프로그래밍
+  * 드라이버 설치
+    * Mysql.com - https://dev.mysql.com/downloads/installer/
+       * 데이터 베이스 생성
+       *  ex) create database contacts
+       *  person 테이블 생성
+       *  ex) create table person (name varchar(20), phone varchar(20), email varchar(20), age int(4));
