@@ -14,3 +14,4 @@ member = {'name':'홍길동','age':18,'phone':'01037873146'}
 computeMinGong
 oop = 은닉화 (정보)
 CSV (Comma Separated Values – 쉼표로 구분된 값)
+웹 크롤링이란 웹상의 정보들을 탐색하고 수집하는 작업을 의미합니다.
