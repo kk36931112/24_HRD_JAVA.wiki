@@ -10,3 +10,7 @@ fruit = ['apple', 'been','orange']
 딕셔너리:인덱스를 의미하는 '키'와 자료의 내용인 '값;을 이용하여 자료를 관리
 score ={'kor':90'eng;:89'math':95}
 member = {'name':'홍길동','age':18,'phone':'01037873146'}
+원본값유지:side-effect
+computeMinGong
+oop = 은닉화 (정보)
+CSV (Comma Separated Values – 쉼표로 구분된 값)
